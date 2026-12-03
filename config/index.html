@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traffic Click</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <!--h1 class="excess header">Traffic Click</h1-->
+
+  <main class="excess view">
+    <form id="configuration" class="content vflex" style="text-align: left;">
+      <div class="header"><h1>Configuration</h1></div>
+      <fieldset class="vflex" style="display: none; gap: 0.5em; padding: 0.5em 1em">
+        <legend>Segmentation</legend>
+        <label for="segmentation-none">
+          <input id="segmentation-none" type="radio" name="segmentation" value="none">
+          None
+        </label>
+        <label for="segmentation-15min">
+          <input id="segmentation-15min" type="radio" name="segmentation" value="15">
+          15 min
+        </label>
+        <label for="segmentation-30min">
+          <input id="segmentation-30min" type="radio" name="segmentation" value="30">
+          30 min
+        </label>
+        <label for="segmentation-1h">
+          <input id="segmentation-1h" type="radio" name="segmentation" value="60">
+          1 h
+        </label>
+      </fieldset>
+      <fieldset class="vflex" style="flex-grow: 1; padding: 0.5em 1em">
+        <legend>Vehicle Types</legend>
+        <textarea name="vehicleTypes" style="flex-grow: 1; resize: none;"></textarea>
+      </fieldset>
+    </form>
+
+    <div><button id="theme-button">Theme</button></div>
+  </main>
+
+  <div class="excess nav">
+    <button id="reset-button">Reset</button>
+    <button type="submit" form="configuration">Done</button>
+    <div></div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+:root[data-theme="light"] {
+    --text-50: hsl(210, 38%, 95%);
+    --text-100: hsl(209, 41%, 90%);
+    --text-200: hsl(210, 39%, 80%);
+    --text-300: hsl(210, 40%, 70%);
+    --text-400: hsl(210, 40%, 60%);
+    --text-500: hsl(211, 40%, 50%);
+    --text-600: hsl(210, 40%, 40%);
+    --text-700: hsl(210, 40%, 30%);
+    --text-800: hsl(210, 39%, 20%);
+    --text-900: hsl(211, 41%, 10%);
+    --text-950: hsl(210, 38%, 5%);
+
+    --background-50: hsl(210, 38%, 95%);
+    --background-100: hsl(209, 41%, 90%);
+    --background-200: hsl(210, 39%, 80%);
+    --background-300: hsl(210, 40%, 70%);
+    --background-400: hsl(210, 40%, 60%);
+    --background-500: hsl(211, 40%, 50%);
+    --background-600: hsl(210, 40%, 40%);
+    --background-700: hsl(210, 40%, 30%);
+    --background-800: hsl(210, 39%, 20%);
+    --background-900: hsl(211, 41%, 10%);
+    --background-950: hsl(210, 38%, 5%);
+
+    --primary-50: hsl(213, 44%, 95%);
+    --primary-100: hsl(209, 45%, 90%);
+    --primary-200: hsl(209, 45%, 80%);
+    --primary-300: hsl(209, 45%, 70%);
+    --primary-400: hsl(209, 45%, 60%);
+    --primary-500: hsl(209, 45%, 50%);
+    --primary-600: hsl(209, 45%, 40%);
+    --primary-700: hsl(209, 45%, 30%);
+    --primary-800: hsl(209, 45%, 20%);
+    --primary-900: hsl(209, 45%, 10%);
+    --primary-950: hsl(207, 44%, 5%);
+
+    --secondary-50: hsl(0, 76%, 95%);
+    --secondary-100: hsl(0, 73%, 90%);
+    --secondary-200: hsl(0, 73%, 80%);
+    --secondary-300: hsl(0, 73%, 70%);
+    --secondary-400: hsl(0, 73%, 60%);
+    --secondary-500: hsl(0, 73%, 50%);
+    --secondary-600: hsl(0, 73%, 40%);
+    --secondary-700: hsl(0, 73%, 30%);
+    --secondary-800: hsl(0, 73%, 20%);
+    --secondary-900: hsl(0, 73%, 10%);
+    --secondary-950: hsl(0, 76%, 5%);
+
+    --accent-50: hsl(208, 52%, 95%);
+    --accent-100: hsl(209, 53%, 90%);
+    --accent-200: hsl(208, 53%, 80%);
+    --accent-300: hsl(208, 52%, 70%);
+    --accent-400: hsl(208, 52%, 60%);
+    --accent-500: hsl(208, 52%, 50%);
+    --accent-600: hsl(208, 52%, 40%);
+    --accent-700: hsl(208, 52%, 30%);
+    --accent-800: hsl(208, 53%, 20%);
+    --accent-900: hsl(209, 53%, 10%);
+    --accent-950: hsl(208, 52%, 5%);
+}
+
+:root[data-theme="dark"] {
+    --text-50: hsl(210, 38%, 5%);
+    --text-100: hsl(211, 41%, 10%);
+    --text-200: hsl(210, 39%, 20%);
+    --text-300: hsl(210, 40%, 30%);
+    --text-400: hsl(210, 40%, 40%);
+    --text-500: hsl(211, 40%, 50%);
+    --text-600: hsl(210, 40%, 60%);
+    --text-700: hsl(210, 40%, 70%);
+    --text-800: hsl(210, 39%, 80%);
+    --text-900: hsl(209, 41%, 90%);
+    --text-950: hsl(210, 38%, 95%);
+
+    --background-50: hsl(210, 38%, 5%);
+    --background-100: hsl(211, 41%, 10%);
+    --background-200: hsl(210, 39%, 20%);
+    --background-300: hsl(210, 40%, 30%);
+    --background-400: hsl(210, 40%, 40%);
+    --background-500: hsl(211, 40%, 50%);
+    --background-600: hsl(210, 40%, 60%);
+    --background-700: hsl(210, 40%, 70%);
+    --background-800: hsl(210, 39%, 80%);
+    --background-900: hsl(209, 41%, 90%);
+    --background-950: hsl(210, 38%, 95%);
+
+    --primary-50: hsl(207, 44%, 5%);
+    --primary-100: hsl(209, 45%, 10%);
+    --primary-200: hsl(209, 45%, 20%);
+    --primary-300: hsl(209, 45%, 30%);
+    --primary-400: hsl(209, 45%, 40%);
+    --primary-500: hsl(209, 45%, 50%);
+    --primary-600: hsl(209, 45%, 60%);
+    --primary-700: hsl(209, 45%, 70%);
+    --primary-800: hsl(209, 45%, 80%);
+    --primary-900: hsl(209, 45%, 90%);
+    --primary-950: hsl(213, 44%, 95%);
+
+    --secondary-50: hsl(0, 76%, 5%);
+    --secondary-100: hsl(0, 73%, 10%);
+    --secondary-200: hsl(0, 73%, 20%);
+    --secondary-300: hsl(0, 73%, 30%);
+    --secondary-400: hsl(0, 73%, 40%);
+    --secondary-500: hsl(0, 73%, 50%);
+    --secondary-600: hsl(0, 73%, 60%);
+    --secondary-700: hsl(0, 73%, 70%);
+    --secondary-800: hsl(0, 73%, 80%);
+    --secondary-900: hsl(0, 73%, 90%);
+    --secondary-950: hsl(0, 76%, 95%);
+
+    --accent-50: hsl(208, 52%, 5%);
+    --accent-100: hsl(209, 53%, 10%);
+    --accent-200: hsl(208, 53%, 20%);
+    --accent-300: hsl(208, 52%, 30%);
+    --accent-400: hsl(208, 52%, 40%);
+    --accent-500: hsl(208, 52%, 50%);
+    --accent-600: hsl(208, 52%, 60%);
+    --accent-700: hsl(208, 52%, 70%);
+    --accent-800: hsl(208, 53%, 80%);
+    --accent-900: hsl(209, 53%, 90%);
+    --accent-950: hsl(208, 52%, 95%);
+}
+
+:root {
+    color: var(--text-950);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background: var(--background-100);
+    text-align: center;
+}
+
+body {
+    display: grid;
+    grid-template-columns:
+        [excessstart] 1fr
+        [content-start] minmax(auto, 60ch)
+        [content-end] 1fr
+        [excessend];
+    grid-template-rows: 1fr auto;
+}
+
+a {
+    color: var(--primary-600);
+}
+
+.excess {
+    grid-column: excessstart / excessend;
+}
+
+.content {
+    grid-column: content-start / content-end;
+}
+
+.header {
+    background-color: var(--background-100);
+    padding-top: 1.2em;
+    padding-bottom: 0.8em;
+    position: sticky;
+    top: 0;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-around;
+    background: #333;
+}
+
+.nav a,
+.nav button,
+.nav div {
+    flex: 1;
+    background: #333;
+    border: none;
+    color: #fff;
+    font-size: 1em;
+}
+
+.nav a,
+.nav button {
+    padding: 0.75rem;
+
+    &:hover {
+        background: #222;
+    }
+
+    &:active {
+        background: #555;
+    }
+}
+
+.nav a {
+    text-decoration: none;
+}
+
+.nav div {
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+}
+
+.nav div label {
+    flex: 1;
+    padding: 0.75rem;
+}
+
+.nav input {
+    opacity: 0;
+    width: 0.1px;
+    height: 0.1px;
+    position: absolute;
+}
