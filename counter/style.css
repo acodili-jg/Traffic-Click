@@ -19,6 +19,10 @@ h2 {
     overflow-y: auto;
 }
 
+.counter {
+    padding: 0 1.25rem 1.25rem 1.25rem;
+}
+
 .counter h3,
 #counterHeader,
 #panel {
